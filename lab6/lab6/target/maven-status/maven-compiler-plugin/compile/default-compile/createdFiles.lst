@@ -1,0 +1,6 @@
+com\example\entity\User.class
+com\example\entity\Report.class
+com\example\utils\XJpa.class
+com\example\servlet\Lab6Servlet.class
+com\example\entity\Favorite.class
+com\example\entity\Video.class
